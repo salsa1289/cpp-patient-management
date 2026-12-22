@@ -1,0 +1,10 @@
+*.o
+*.exe
+*.elf
+*.hex
+/build/
+/bin/
+/obj/
+transplantPatients.txt
+registry
+patient-queue/patient-queue
